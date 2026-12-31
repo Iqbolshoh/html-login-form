@@ -18,8 +18,8 @@ A stylish and modern **login form** built with **HTML & CSS**. Featuring a **cle
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/Iqbolshoh/html-css-form.git
-cd html-css-form
+git clone https://github.com/Iqbolshoh/html-login-form.git
+cd html-login-form
 ```
 
 **Open `index.html`** in your browser and enjoy! 🎨
