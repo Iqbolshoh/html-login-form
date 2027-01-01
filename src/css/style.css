@@ -16,7 +16,7 @@ body {
     box-sizing: border-box;
 }
 
-.backgraund {
+.background {
     width: 430px;
     height: 520px;
     position: absolute;
@@ -25,7 +25,7 @@ body {
     left: 50%;
 }
 
-.backgraund .shape {
+.background .shape {
     height: 200px;
     width: 200px;
     position: absolute;
@@ -152,7 +152,7 @@ button:hover {
 }
 
 @media (max-width: 520px) {
-    .backgraund .shape {
+    .background .shape {
         height: 150px;
         width: 150px;
     }
@@ -202,7 +202,7 @@ button:hover {
         width: 315px;
     }
 
-    .backgraund .shape {
+    .background .shape {
         height: 130px;
         width: 130px;
     }
