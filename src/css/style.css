@@ -45,7 +45,7 @@ body {
 }
 
 form {
-    height: 520px;
+    min-height: 520px;
     width: 400px;
     background-color: rgba(255, 255, 255, 0.13);
     position: absolute;
@@ -101,7 +101,7 @@ input {
     color: #e5e5e5;
 }
 
-button {
+.login-button {
     margin-top: 35px;
     width: 100%;
     background-color: #ffffff;
@@ -118,7 +118,8 @@ button {
     transition: background-color 0.3s ease;
 }
 
-button:hover {
+.login-button:hover,
+.login-button:focus-visible {
     background-color: #080710;
     color: #ffffff;
 }
@@ -129,8 +130,10 @@ button:hover {
     justify-content: space-between;
 }
 
-.social div {
+.social button {
     width: 49%;
+    font-size: 16px;
+    cursor: pointer;
     border-radius: 3px;
     padding: 12px;
     background-color: rgba(255, 255, 255, 0.27);
@@ -139,16 +142,37 @@ button:hover {
     transition: background-color 0.3s ease;
 }
 
-.social div:hover {
+.social button:hover,
+.social button:focus-visible {
     background-color: rgba(255, 255, 255, 0.47);
 }
 
-.social .fb {
+.social .facebook:hover,
+.social .facebook:focus-visible {
     background-color: #3b5998;
 }
 
-.social .fb:hover {
-    background-color: #8b9dc3;
+input:focus {
+    box-shadow: 0 0 0 2px #23a2f6;
+}
+
+input.invalid {
+    box-shadow: 0 0 0 2px #ff512f;
+}
+
+.form-message {
+    min-height: 20px;
+    margin-top: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.form-message.error {
+    color: #ff8a6b;
+}
+
+.form-message.success {
+    color: #7ee2a8;
 }
 
 @media (max-width: 520px) {
@@ -168,8 +192,9 @@ button:hover {
     }
 
     form {
-        height: 420px;
+        min-height: 420px;
         width: 330px;
+        padding: 40px 25px;
     }
 
     label {
@@ -181,24 +206,27 @@ button:hover {
         font-size: 14px;
     }
 
-    button {
+    .login-button {
+        margin-top: 25px;
         height: 40px;
+        padding: 0;
+        align-items: center;
         font-size: 16px;
     }
 
-    .social div {
-        width: 120px;
+    .social {
+        gap: 10px;
     }
 
-    .social .go,
-    .fb {
-        font-size: 18px;
+    .social button {
+        flex: 1;
+        width: auto;
     }
 }
 
 @media (max-width: 380px) {
     form {
-        height: 420px;
+        min-height: 420px;
         width: 315px;
     }
 
@@ -210,7 +238,7 @@ button:hover {
 
 @media (max-width: 330px) {
     form {
-        height: 420px;
+        min-height: 420px;
         width: 300px;
     }
 }
