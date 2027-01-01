@@ -4,6 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap">
     <link rel="stylesheet" href="./src/css/style.css">
     <link rel="icon" href="./favicon.ico">
     <title>HTML Login Form</title>
@@ -14,18 +17,22 @@
         <div class="shape"></div>
         <div class="shape"></div>
     </div>
-    <form action="login.php">
+    <form id="login-form" method="post" novalidate>
         <h3>Login</h3>
-        <label for="username">Iqbolshoh</label>
-        <input type="text" placeholder="Enter your username" id="username" name="username">
+        <label for="username">Username</label>
+        <input type="text" placeholder="Enter your username" id="username" name="username"
+            autocomplete="username" required minlength="3">
         <label for="password">Password</label>
-        <input type="password" placeholder="Enter your password" id="password" name="password">
-        <button>Login</button>
+        <input type="password" placeholder="Enter your password" id="password" name="password"
+            autocomplete="current-password" required minlength="6">
+        <button type="submit" class="login-button">Login</button>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
         <div class="social">
-            <div class="google">Google</div>
-            <div class="facebook">Facebook</div>
+            <button type="button" class="google">Google</button>
+            <button type="button" class="facebook">Facebook</button>
         </div>
     </form>
+    <script src="./src/js/main.js"></script>
 </body>
 
 </html>
